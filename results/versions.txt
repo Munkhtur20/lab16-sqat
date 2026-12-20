@@ -1,0 +1,8 @@
+openjdk version "21.0.11" 2026-04-21 LTS
+OpenJDK Runtime Environment (build 21.0.11+11-LTS)
+OpenJDK 64-Bit Server VM (build 21.0.11+11-LTS, mixed mode, sharing)
+Apache Maven 3.9.6 (bc0240f3c744dd6b6ec2920b3cd08dcc295161ae)
+Maven home: /Users/imac/apache-maven-3.9.6
+Java version: 21.0.11, vendor: BellSoft, runtime: /Library/Java/JavaVirtualMachines/liberica-jdk-21-full.jdk/Contents/Home
+Default locale: en_MN, platform encoding: UTF-8
+OS name: "mac os x", version: "26.6", arch: "aarch64", family: "mac"
